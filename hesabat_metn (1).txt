@@ -1,0 +1,15 @@
+LAYİHƏ HESABATI: Onlayn mağaza sifarişlərinin təhlili
+
+1. Məqsəd və məlumat. 101 sətirlik sifariş verilənləri təhlil edildi; təmizləmədən sonra 100 sətir qaldı.
+
+2. Təmizləmə. 1 təkrar sətir silindi, status yazılışı vahid formaya salındı, 1 mənfi müddət və 1 sıfır qiymət boş (NaN) edildi, 1 boş müddət saxlanıldı.
+
+3. Gəlir. Yalnız çatdırılan sifarişlərdən ümumi gəlir 14297.36 AZN-dir. Ən çox gəlir gətirən şəhər: Bakı (5240.23 AZN); ən az: Gəncə (1563.42 AZN).
+
+4. Statuslar. Çatdırıldı 82.0%, ləğv 10.0%, qaytarma 8.0%. Ən çox qaytarılan məhsul: Flash disk (3 dəfə).
+
+5. Çatdırılma. Ən sürətli şəhər Bakı (1.85 gün), ən yavaş Gəncə (5.73 gün). Ən çox gecikmə: Gəncə (15 sifariş).
+
+6. Model. Xətti reqressiya müddəti orta hesabla 0.45 gün səhvlə təxmin edir (baza: 1.74); R² = 0.92. Hər 100 km əlavə məsafə müddəti təxminən 1.13 gün artırır.
+
+7. Məhdudiyyətlər. (a) Gecikmənin başqa səbəbləri: hava, kuryer yükü, anbar emalı, bayram günləri. (b) Verilənlərdə məsafələr yalnız 5-24, 30-44, 201-217, 311-329 və 351-368 km aralığındadır; 150 km üçün model yoxlanmayıb. (c) Ləğv və qaytarmalar nəzərə alınmasa gəlir 17589.90 AZN olardı; bu, real gəlirdən 3292.54 AZN (18.7%) çoxdur. Kiçik nümunə (100 sətir) nəticələrin ümumiləşdirilməsini məhdudlaşdırır.
